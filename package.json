@@ -1,0 +1,11 @@
+{
+  "name": "familiar-my-module",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "A Familiar module — TODO: describe what it does",
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "keywords": ["familiar", "module"],
+  "license": "MIT"
+}
